@@ -6,28 +6,28 @@
 class Gm < Formula
   desc "ghq-style repository manager with a built-in fuzzy finder"
   homepage "https://github.com/jedipunkz/gm"
-  version "0.2.7"
+  version "0.2.8"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/jedipunkz/gm/releases/download/v0.2.7/gm_0.2.7_darwin_amd64.tar.gz"
-      sha256 "e0da79995381d7e54f1c2809af84c05f0085d201b19c62d421a2d9b19eeea724"
+      url "https://github.com/jedipunkz/gm/releases/download/v0.2.8/gm_0.2.8_darwin_amd64.tar.gz"
+      sha256 "05e509ee1cdd47bd00fdc323209028d687a545dd283fc9691b2b641ee813273b"
     end
     on_arm do
-      url "https://github.com/jedipunkz/gm/releases/download/v0.2.7/gm_0.2.7_darwin_arm64.tar.gz"
-      sha256 "6f4109e20419347f2920f945281d384098ec89620a81d03fca4653b9a1613943"
+      url "https://github.com/jedipunkz/gm/releases/download/v0.2.8/gm_0.2.8_darwin_arm64.tar.gz"
+      sha256 "13b04b2bd2d349b18171cffbde11cfd679e4213f8c8660a4b7cfa97c38a50311"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jedipunkz/gm/releases/download/v0.2.7/gm_0.2.7_linux_amd64.tar.gz"
-      sha256 "d25a64726a7d5641b368e9bd7aab41259bee640f899c591aa1750d9859c4a430"
+      url "https://github.com/jedipunkz/gm/releases/download/v0.2.8/gm_0.2.8_linux_amd64.tar.gz"
+      sha256 "f01f8ef3f9ab9fb894e262bd1690ce8680b64613ea86c59e2346a46ce18e41db"
     end
     on_arm do
-      url "https://github.com/jedipunkz/gm/releases/download/v0.2.7/gm_0.2.7_linux_arm64.tar.gz"
-      sha256 "21c9b0a1dcc924b41278654c5ba79750441d32dbc8d00775d026a36837992c2d"
+      url "https://github.com/jedipunkz/gm/releases/download/v0.2.8/gm_0.2.8_linux_arm64.tar.gz"
+      sha256 "3fc3da227f357c7174ce33986da63acc9e59b865d4e6fb6bc9d66cf96bfc8c8e"
     end
   end
 
